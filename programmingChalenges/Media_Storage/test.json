@@ -1,0 +1,6 @@
+{
+  "model": "moondream",
+  "prompt": "describe this image",
+  "images": ["<base64_of_test_frame.jpg>"],
+  "stream": false
+}
